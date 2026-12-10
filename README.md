@@ -1,4 +1,4 @@
-# <img src="https://github.com/TravikSkoot/screenshot-folder-opener/src/main/resources/assets/screenshotfolderopener/icon.png?raw=true" alt="Mod Icon" width="32"/> Screenshot Folder Opener
+# <img src="https://github.com/TravikSkoot/screenshot-folder-opener/blob/master/src/main/resources/assets/screenshotfolderopener/icon.png?raw=true" alt="Mod Icon" width="32"/> Screenshot Folder Opener
 
 Skip the folder hunt. Right-click a screenshot in chat to open its folder with the file already selected.
 
@@ -29,24 +29,24 @@ This mod runs entirely on your client. You do **not** need to install it on a se
 
 The tooltip and the Mod Menu description are translated into 17 languages:
 
-| Language | Code |
-| --- | --- |
-| English (US) | `en_us` |
-| German | `de_de` |
-| French | `fr_fr` |
-| Spanish | `es_es` |
-| Italian | `it_it` |
-| Portuguese (Brazil) | `pt_br` |
-| Dutch | `nl_nl` |
-| Polish | `pl_pl` |
-| Russian | `ru_ru` |
-| Ukrainian | `uk_ua` |
-| Turkish | `tr_tr` |
-| Swedish | `sv_se` |
-| Czech | `cs_cz` |
-| Japanese | `ja_jp` |
-| Korean | `ko_kr` |A
-| Chinese (Simplified) | `zh_cn` |
+| Language              | Code    |
+|-----------------------|---------|
+| English (US)          | `en_us` |
+| German                | `de_de` |
+| French                | `fr_fr` |
+| Spanish               | `es_es` |
+| Italian               | `it_it` |
+| Portuguese (Brazil)   | `pt_br` |
+| Dutch                 | `nl_nl` |
+| Polish                | `pl_pl` |
+| Russian               | `ru_ru` |
+| Ukrainian             | `uk_ua` |
+| Turkish               | `tr_tr` |
+| Swedish               | `sv_se` |
+| Czech                 | `cs_cz` |
+| Japanese              | `ja_jp` |
+| Korean                | `ko_kr` |
+| Chinese (Simplified)  | `zh_cn` |
 | Chinese (Traditional) | `zh_tw` |
 
 Spotted a mistake or want to add your language? Translations live in `src/main/resources/assets/screenshotfolderopener/lang/`. Pull requests are welcome, see the [Contributing Guide](docs/CONTRIBUTING.md).
