@@ -1,0 +1,8 @@
+{
+  "modmenu.descriptionTranslation.screenshotfolderopener": "Haz clic derecho en una captura de pantalla del chat para abrir su carpeta con el archivo seleccionado.",
+  "screenshotfolderopener.hover.title": "Captura de pantalla",
+  "screenshotfolderopener.hover.left.key": "Clic izquierdo",
+  "screenshotfolderopener.hover.left.action": "Abrir imagen",
+  "screenshotfolderopener.hover.right.key": "Clic derecho",
+  "screenshotfolderopener.hover.right.action": "Mostrar en la carpeta"
+}

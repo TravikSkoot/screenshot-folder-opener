@@ -1,0 +1,8 @@
+{
+  "modmenu.descriptionTranslation.screenshotfolderopener": "Kliknij prawym przyciskiem myszy zrzut ekranu na czacie, aby otworzyć jego folder z zaznaczonym plikiem.",
+  "screenshotfolderopener.hover.title": "Zrzut ekranu",
+  "screenshotfolderopener.hover.left.key": "Lewy przycisk",
+  "screenshotfolderopener.hover.left.action": "Otwórz obraz",
+  "screenshotfolderopener.hover.right.key": "Prawy przycisk",
+  "screenshotfolderopener.hover.right.action": "Pokaż w folderze"
+}

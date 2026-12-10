@@ -1,0 +1,8 @@
+{
+  "modmenu.descriptionTranslation.screenshotfolderopener": "Klik met de rechtermuisknop op een screenshot in de chat om de map te openen met het bestand geselecteerd.",
+  "screenshotfolderopener.hover.title": "Screenshot",
+  "screenshotfolderopener.hover.left.key": "Linkermuisknop",
+  "screenshotfolderopener.hover.left.action": "Afbeelding openen",
+  "screenshotfolderopener.hover.right.key": "Rechtermuisknop",
+  "screenshotfolderopener.hover.right.action": "Tonen in map"
+}

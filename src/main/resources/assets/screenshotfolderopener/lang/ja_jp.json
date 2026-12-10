@@ -1,0 +1,8 @@
+{
+  "modmenu.descriptionTranslation.screenshotfolderopener": "チャット内のスクリーンショットを右クリックすると、そのファイルを選択した状態でフォルダが開きます。",
+  "screenshotfolderopener.hover.title": "スクリーンショット",
+  "screenshotfolderopener.hover.left.key": "左クリック",
+  "screenshotfolderopener.hover.left.action": "画像を開く",
+  "screenshotfolderopener.hover.right.key": "右クリック",
+  "screenshotfolderopener.hover.right.action": "フォルダで表示"
+}

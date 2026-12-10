@@ -1,0 +1,8 @@
+{
+  "modmenu.descriptionTranslation.screenshotfolderopener": "Rechtsklick auf einen Screenshot im Chat öffnet seinen Ordner mit ausgewählter Datei.",
+  "screenshotfolderopener.hover.title": "Screenshot",
+  "screenshotfolderopener.hover.left.key": "Linksklick",
+  "screenshotfolderopener.hover.left.action": "Bild öffnen",
+  "screenshotfolderopener.hover.right.key": "Rechtsklick",
+  "screenshotfolderopener.hover.right.action": "Im Ordner anzeigen"
+}

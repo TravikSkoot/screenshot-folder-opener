@@ -1,0 +1,8 @@
+{
+  "modmenu.descriptionTranslation.screenshotfolderopener": "Sohbetteki bir ekran görüntüsüne sağ tıklayarak dosyası seçili halde klasörünü aç.",
+  "screenshotfolderopener.hover.title": "Ekran görüntüsü",
+  "screenshotfolderopener.hover.left.key": "Sol tık",
+  "screenshotfolderopener.hover.left.action": "Görseli aç",
+  "screenshotfolderopener.hover.right.key": "Sağ tık",
+  "screenshotfolderopener.hover.right.action": "Klasörde göster"
+}

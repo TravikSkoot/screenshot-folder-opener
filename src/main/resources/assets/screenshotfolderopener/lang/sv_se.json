@@ -1,0 +1,8 @@
+{
+  "modmenu.descriptionTranslation.screenshotfolderopener": "Högerklicka på en skärmdump i chatten för att öppna dess mapp med filen markerad.",
+  "screenshotfolderopener.hover.title": "Skärmdump",
+  "screenshotfolderopener.hover.left.key": "Vänsterklick",
+  "screenshotfolderopener.hover.left.action": "Öppna bild",
+  "screenshotfolderopener.hover.right.key": "Högerklick",
+  "screenshotfolderopener.hover.right.action": "Visa i mapp"
+}

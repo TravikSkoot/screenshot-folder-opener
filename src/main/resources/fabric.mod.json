@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "screenshotfolderopener",
+	"version": "${version}",
+	"name": "Screenshot Folder Opener",
+	"description": "Right-click a screenshot in chat to open its folder with the file already selected.",
+	"authors": [
+		"TravikSkoot"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/screenshot-folder-opener",
+		"sources": "https://github.com/TravikSkoot/screenshot-folder-opener",
+		"issues": "https://github.com/TravikSkoot/screenshot-folder-opener/issues"
+	},
+	"license": "CC-BY-NC-SA-4.0",
+	"icon": "assets/screenshotfolderopener/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"de.travikskoot.screenshotfolderopener.ScreenshotFolderOpener"
+		]
+	},
+	"mixins": [
+		{
+			"config": "screenshotfolderopener.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

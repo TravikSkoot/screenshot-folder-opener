@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "de.travikskoot.screenshotfolderopener.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"SFOChatComponentMixin",
+		"SFOChatScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

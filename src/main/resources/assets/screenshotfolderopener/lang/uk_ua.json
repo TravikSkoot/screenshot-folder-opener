@@ -1,0 +1,8 @@
+{
+  "modmenu.descriptionTranslation.screenshotfolderopener": "Клацніть правою кнопкою миші по скріншоту в чаті, щоб відкрити його теку з виділеним файлом.",
+  "screenshotfolderopener.hover.title": "Скріншот",
+  "screenshotfolderopener.hover.left.key": "Лівий клік",
+  "screenshotfolderopener.hover.left.action": "Відкрити зображення",
+  "screenshotfolderopener.hover.right.key": "Правий клік",
+  "screenshotfolderopener.hover.right.action": "Показати в теці"
+}

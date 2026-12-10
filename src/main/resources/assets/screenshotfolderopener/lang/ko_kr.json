@@ -1,0 +1,8 @@
+{
+  "modmenu.descriptionTranslation.screenshotfolderopener": "채팅의 스크린샷을 우클릭하면 해당 파일이 선택된 상태로 폴더가 열립니다.",
+  "screenshotfolderopener.hover.title": "스크린샷",
+  "screenshotfolderopener.hover.left.key": "좌클릭",
+  "screenshotfolderopener.hover.left.action": "이미지 열기",
+  "screenshotfolderopener.hover.right.key": "우클릭",
+  "screenshotfolderopener.hover.right.action": "폴더에서 보기"
+}
