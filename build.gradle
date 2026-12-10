@@ -5,8 +5,12 @@ plugins {
 }
 
 def mcVersion = project.minecraft_version.replaceFirst(/-(rc|pre)-(\d+)$/, '-$1.$2')
-def mcLine = mcVersion.tokenize('.').take(2).join('.')
-def modVersion = "${project.version}+${mcLine}.x"
+
+def lineOf = { String v -> v.tokenize('.').take(2).join('.') }
+def mcLine = lineOf(mcVersion)
+def lineCount = rootProject.childProjects.keySet().count { lineOf(it) == mcLine }
+def lineLabel = lineCount > 1 ? "${mcLine}.x" : mcLine
+def modVersion = "${project.version}+${lineLabel}"
 
 repositories {
 	// Add repositories to retrieve artifacts from in here.
