@@ -4,5 +4,6 @@
   "screenshotfolderopener.hover.left.key": "Linkermuisknop",
   "screenshotfolderopener.hover.left.action": "Afbeelding openen",
   "screenshotfolderopener.hover.right.key": "Rechtermuisknop",
-  "screenshotfolderopener.hover.right.action": "Tonen in map"
+  "screenshotfolderopener.hover.right.action": "Tonen in map",
+  "screenshotfolderopener.message.missing": "Screenshot niet gevonden: %s"
 }

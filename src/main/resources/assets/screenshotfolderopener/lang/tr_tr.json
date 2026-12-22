@@ -4,5 +4,6 @@
   "screenshotfolderopener.hover.left.key": "Sol tık",
   "screenshotfolderopener.hover.left.action": "Görseli aç",
   "screenshotfolderopener.hover.right.key": "Sağ tık",
-  "screenshotfolderopener.hover.right.action": "Klasörde göster"
+  "screenshotfolderopener.hover.right.action": "Klasörde göster",
+  "screenshotfolderopener.message.missing": "Ekran görüntüsü bulunamadı: %s"
 }

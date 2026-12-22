@@ -4,5 +4,6 @@
   "screenshotfolderopener.hover.left.key": "Botão esquerdo",
   "screenshotfolderopener.hover.left.action": "Abrir imagem",
   "screenshotfolderopener.hover.right.key": "Botão direito",
-  "screenshotfolderopener.hover.right.action": "Mostrar na pasta"
+  "screenshotfolderopener.hover.right.action": "Mostrar na pasta",
+  "screenshotfolderopener.message.missing": "Captura de tela não encontrada: %s"
 }

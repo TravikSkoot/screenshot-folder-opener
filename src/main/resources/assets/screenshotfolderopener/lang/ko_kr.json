@@ -4,5 +4,6 @@
   "screenshotfolderopener.hover.left.key": "좌클릭",
   "screenshotfolderopener.hover.left.action": "이미지 열기",
   "screenshotfolderopener.hover.right.key": "우클릭",
-  "screenshotfolderopener.hover.right.action": "폴더에서 보기"
+  "screenshotfolderopener.hover.right.action": "폴더에서 보기",
+  "screenshotfolderopener.message.missing": "스크린샷을 찾을 수 없습니다: %s"
 }

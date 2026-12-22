@@ -4,5 +4,6 @@
   "screenshotfolderopener.hover.left.key": "Lewy przycisk",
   "screenshotfolderopener.hover.left.action": "Otwórz obraz",
   "screenshotfolderopener.hover.right.key": "Prawy przycisk",
-  "screenshotfolderopener.hover.right.action": "Pokaż w folderze"
+  "screenshotfolderopener.hover.right.action": "Pokaż w folderze",
+  "screenshotfolderopener.message.missing": "Nie znaleziono zrzutu ekranu: %s"
 }

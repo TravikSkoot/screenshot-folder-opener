@@ -4,5 +4,6 @@
   "screenshotfolderopener.hover.left.key": "Clic sinistro",
   "screenshotfolderopener.hover.left.action": "Apri immagine",
   "screenshotfolderopener.hover.right.key": "Clic destro",
-  "screenshotfolderopener.hover.right.action": "Mostra nella cartella"
+  "screenshotfolderopener.hover.right.action": "Mostra nella cartella",
+  "screenshotfolderopener.message.missing": "Screenshot non trovato: %s"
 }

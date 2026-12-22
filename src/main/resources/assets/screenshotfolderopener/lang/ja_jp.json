@@ -4,5 +4,6 @@
   "screenshotfolderopener.hover.left.key": "左クリック",
   "screenshotfolderopener.hover.left.action": "画像を開く",
   "screenshotfolderopener.hover.right.key": "右クリック",
-  "screenshotfolderopener.hover.right.action": "フォルダで表示"
+  "screenshotfolderopener.hover.right.action": "フォルダで表示",
+  "screenshotfolderopener.message.missing": "スクリーンショットが見つかりません: %s"
 }

@@ -4,5 +4,6 @@
   "screenshotfolderopener.hover.left.key": "Clic izquierdo",
   "screenshotfolderopener.hover.left.action": "Abrir imagen",
   "screenshotfolderopener.hover.right.key": "Clic derecho",
-  "screenshotfolderopener.hover.right.action": "Mostrar en la carpeta"
+  "screenshotfolderopener.hover.right.action": "Mostrar en la carpeta",
+  "screenshotfolderopener.message.missing": "Captura de pantalla no encontrada: %s"
 }

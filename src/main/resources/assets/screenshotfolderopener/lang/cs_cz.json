@@ -4,5 +4,6 @@
   "screenshotfolderopener.hover.left.key": "Levé tlačítko",
   "screenshotfolderopener.hover.left.action": "Otevřít obrázek",
   "screenshotfolderopener.hover.right.key": "Pravé tlačítko",
-  "screenshotfolderopener.hover.right.action": "Zobrazit ve složce"
+  "screenshotfolderopener.hover.right.action": "Zobrazit ve složce",
+  "screenshotfolderopener.message.missing": "Snímek obrazovky nebyl nalezen: %s"
 }

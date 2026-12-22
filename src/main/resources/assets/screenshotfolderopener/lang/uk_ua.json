@@ -4,5 +4,6 @@
   "screenshotfolderopener.hover.left.key": "Лівий клік",
   "screenshotfolderopener.hover.left.action": "Відкрити зображення",
   "screenshotfolderopener.hover.right.key": "Правий клік",
-  "screenshotfolderopener.hover.right.action": "Показати в теці"
+  "screenshotfolderopener.hover.right.action": "Показати в теці",
+  "screenshotfolderopener.message.missing": "Скріншот не знайдено: %s"
 }

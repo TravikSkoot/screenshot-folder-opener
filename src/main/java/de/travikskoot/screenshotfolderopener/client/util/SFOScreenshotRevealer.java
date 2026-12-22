@@ -2,6 +2,9 @@ package de.travikskoot.screenshotfolderopener.client.util;
 
 import com.mojang.blaze3d.Blaze3D;
 import de.travikskoot.screenshotfolderopener.ScreenshotFolderOpener;
+import net.minecraft.ChatFormatting;
+import net.minecraft.client.Minecraft;
+import net.minecraft.network.chat.Component;
 import net.minecraft.util.Util;
 
 import java.io.IOException;
@@ -18,24 +21,42 @@ public final class SFOScreenshotRevealer {
     }
 
     public static void reveal(Path file, Path folder) {
-        try {
-            if (Files.exists(file)) {
-                if (WINDOWS) {
-                    new ProcessBuilder("explorer.exe", "/select,", file.toString()).start();
-                    return;
-                }
-                if (MAC) {
-                    new ProcessBuilder("open", "-R", file.toString()).start();
-                    return;
-                }
-            }
-        } catch (IOException e) {
-            ScreenshotFolderOpener.LOGGER.warn("Could not reveal screenshot", e);
-        }
-        //? if <=26.2 {
-        /*Util.getPlatform().openPath(folder);
-        *///?} else {
-        Blaze3D.openPath(folder);
-        //?}
-    }
+		if (!Files.exists(file)) {
+			ScreenshotFolderOpener.LOGGER.warn("Screenshot no longer exists: {}", file);
+			// TODO: Translations
+			notifyMissing(file);
+			return;
+		}
+		try {
+			if (WINDOWS) {
+				if (SFOWindowsReveal.reveal(file)) {
+					return;
+				}
+				new ProcessBuilder("explorer.exe", "/select,", file.toString()).start();
+				return;
+			}
+			if (MAC) {
+				new ProcessBuilder("open", "-R", file.toString()).start();
+				return;
+			}
+		} catch (IOException | LinkageError e) {
+			ScreenshotFolderOpener.LOGGER.warn("Could not reveal screenshot", e);
+		}
+		//? if <=26.2 {
+		/*Util.getPlatform().openPath(folder);
+		*///?} else {
+		Blaze3D.openPath(folder);
+		//?}
+	}
+
+	private static void notifyMissing(Path file) {
+		Component message = Component.translatable(
+				"screenshotfolderopener.message.missing",
+				file.getFileName().toString()
+		).withStyle(ChatFormatting.RED);
+		Minecraft minecraft = Minecraft.getInstance();
+		if (minecraft.player != null) {
+			minecraft.player.sendOverlayMessage(message);
+		}
+	}
 }
