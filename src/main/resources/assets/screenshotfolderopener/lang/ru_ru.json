@@ -1,0 +1,8 @@
+{
+  "modmenu.descriptionTranslation.screenshotfolderopener": "Щёлкните правой кнопкой мыши по скриншоту в чате, чтобы открыть его папку с выделенным файлом.",
+  "screenshotfolderopener.hover.title": "Скриншот",
+  "screenshotfolderopener.hover.left.key": "Левый клик",
+  "screenshotfolderopener.hover.left.action": "Открыть изображение",
+  "screenshotfolderopener.hover.right.key": "Правый клик",
+  "screenshotfolderopener.hover.right.action": "Показать в папке"
+}

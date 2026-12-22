@@ -84,6 +84,14 @@ class Context(
 		}.getOrElse { emptyList() }
 	}
 
+	val gitHash: String by lazy {
+		runCatching {
+			project.providers.exec {
+				commandLine("git", "-C", project.rootDir.absolutePath, "rev-parse", "--short", "HEAD")
+			}.standardOutput.asText.get().trim()
+		}.getOrDefault("unknown")
+	}
+
 	val sourcesUrl: String by lazy { require("mod.sources_url") }
 	val homepageUrl: String by lazy { require("mod.homepage_url") }
 	val discordUrl: String by lazy { optional("mod.discord_url") }
@@ -91,7 +99,7 @@ class Context(
 
 	val isSnapshot: Boolean by lazy { !project.envTrue("MOD_IS_RELEASE") }
 	val baseVersion: String by lazy { "$modVersion$channelTag" }
-	val snapshotSuffix: String by lazy { if (isSnapshot) "-SNAPSHOT" else "" }
+	val snapshotSuffix: String by lazy { if (isSnapshot) "-SNAPSHOT-${gitHash}" else "" }
 	val fullVersion: String by lazy { "$baseVersion-${loader.id}+$currentMcVersion$snapshotSuffix" }
 	val basicVersion: String by lazy { "$baseVersion$snapshotSuffix" }
 

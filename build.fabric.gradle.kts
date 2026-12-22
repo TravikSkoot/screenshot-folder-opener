@@ -16,8 +16,13 @@ stonecutter {
 platform {
 	loader = "fabric"
 	dependencies {
+		val mcRange = if (sc.properties.contains("deps.versionRange"))
+			prop("deps.versionRange")
+		else
+			"~" + prop("deps.minecraft").split(".").take(2).joinToString(".")
+
 		required("minecraft") {
-			fabricLikeVersionRange = prop("deps.minecraft")
+			fabricLikeVersionRange = mcRange
 		}
 		required("fabric-api") {
 			slug("fabric-api")

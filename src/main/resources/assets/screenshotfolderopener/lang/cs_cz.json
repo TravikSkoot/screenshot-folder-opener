@@ -1,0 +1,8 @@
+{
+  "modmenu.descriptionTranslation.screenshotfolderopener": "Klikni pravým tlačítkem na snímek obrazovky v chatu a otevři jeho složku s vybraným souborem.",
+  "screenshotfolderopener.hover.title": "Snímek obrazovky",
+  "screenshotfolderopener.hover.left.key": "Levé tlačítko",
+  "screenshotfolderopener.hover.left.action": "Otevřít obrázek",
+  "screenshotfolderopener.hover.right.key": "Pravé tlačítko",
+  "screenshotfolderopener.hover.right.action": "Zobrazit ve složce"
+}

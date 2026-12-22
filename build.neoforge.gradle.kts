@@ -11,15 +11,26 @@ stonecutter {
 }
 
 platform {
-	loader = "neoforge"
-	dependencies {
-		required("minecraft") {
-			forgeLikeVersionRange = prop("deps.minecraft")
-		}
-		required("neoforge") {
-			forgeLikeVersionRange.set("[${prop("deps.neoforge")},)")
-		}
-	}
+    loader = "neoforge"
+    dependencies {
+       val mcRange = if (sc.properties.contains("deps.minecraft-range"))
+          prop("deps.minecraft-range")
+       else {
+          val (major, minor) = prop("deps.minecraft").split(".").take(2)
+          "[$major.$minor,$major.${minor.toInt() + 1})"
+       }
+       val neoMin = if (sc.properties.contains("deps.neoforge-min"))
+          prop("deps.neoforge-min")
+       else
+          prop("deps.neoforge").split(".").take(2).joinToString(".")
+
+       required("minecraft") {
+          forgeLikeVersionRange = mcRange
+       }
+       required("neoforge") {
+          forgeLikeVersionRange.set("[$neoMin,)")
+       }
+    }
 }
 
 neoForge {

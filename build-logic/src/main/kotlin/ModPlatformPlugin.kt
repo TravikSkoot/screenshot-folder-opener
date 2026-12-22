@@ -108,7 +108,7 @@ abstract class ModPlatformPlugin @Inject constructor() : Plugin<Project> {
 	private fun Project.configureJava(ctx: Context) {
 		extensions.configure<JavaPluginExtension>("java") {
 			withSourcesJar()
-			withJavadocJar()
+			//withJavadocJar()
 			sourceCompatibility = ctx.javaVersion
 			targetCompatibility = ctx.javaVersion
 			toolchain {
@@ -145,12 +145,18 @@ abstract class ModPlatformPlugin @Inject constructor() : Plugin<Project> {
 	private fun Project.configureProcessResources(ctx: Context) {
 		val javaVersionValue = "JAVA_${ctx.javaVersion.majorVersion}"
 		val excluded = ctx.loader.excludedResources
+		val activeAw = "aw/${ctx.currentMcVersion}." +
+			if (ctx.loader.isFabricLike) "accesswidener" else "cfg"
+
 		tasks.named<ProcessResources>("processResources") {
 			dependsOn(tasks.named("stonecutterGenerate"), "kspKotlin")
 			filesMatching("*.mixins.json") {
 				expand("java" to javaVersionValue)
 			}
 			exclude(excluded)
+			exclude { details ->
+				details.path.startsWith("aw/") && details.path != activeAw
+			}
 		}
 	}
 
@@ -158,6 +164,15 @@ abstract class ModPlatformPlugin @Inject constructor() : Plugin<Project> {
 		val generateTask = tasks.named("generateModManifest")
 		tasks.withType<Jar>().configureEach {
 			archiveBaseName.set(ctx.modId)
+
+			val mcLabel = when (ctx.currentMcVersion) {
+				"26.1.2" -> "26.1.x"
+				"26.4.1" -> "26.4.x"
+				else -> ctx.currentMcVersion
+			}
+
+			archiveVersion.set(ctx.fullVersion.replace(ctx.currentMcVersion, mcLabel))
+
 			dependsOn(generateTask)
 			if (ctx.loader is Loader.Forge) {
 				manifest.attributes(ctx.loader.mixinConfigAttribute to "${ctx.modId}.mixins.json")
@@ -186,7 +201,7 @@ abstract class ModPlatformPlugin @Inject constructor() : Plugin<Project> {
 			from(
 				tasks.named(ctx.extension.jarTask.get()),
 				tasks.named(ctx.extension.sourcesJarTask.get()),
-				tasks.named("javadocJar")
+				//tasks.named("javadocJar")
 			)
 			into(rootProject.layout.buildDirectory.file("libs/${ctx.basicVersion}"))
 			dependsOn("build")

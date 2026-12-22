@@ -1,0 +1,8 @@
+{
+  "modmenu.descriptionTranslation.screenshotfolderopener": "在聊天中對截圖按右鍵，即可開啟其資料夾並選取該檔案。",
+  "screenshotfolderopener.hover.title": "螢幕截圖",
+  "screenshotfolderopener.hover.left.key": "左鍵點擊",
+  "screenshotfolderopener.hover.left.action": "開啟圖片",
+  "screenshotfolderopener.hover.right.key": "右鍵點擊",
+  "screenshotfolderopener.hover.right.action": "在資料夾中顯示"
+}
