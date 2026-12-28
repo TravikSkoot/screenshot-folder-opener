@@ -42,3 +42,13 @@ fun RepositoryHandler.strictMaven(
 
 val JSON = Json { prettyPrint = true; encodeDefaults = true; explicitNulls = false }
 val TOML = Toml { }
+
+private val releaseVersionRegex = Regex("""^(\d+)\.(\d+)\.(\d+)$""")
+
+private const val PATCH_LABEL_MIN_MAJOR = 26
+
+fun minecraftVersionLabel(version: String): String =
+	releaseVersionRegex.matchEntire(version)?.let { m ->
+		val (major, minor, patch) = m.destructured
+		if (major.toInt() >= PATCH_LABEL_MIN_MAJOR && patch.toInt() > 0) "$major.$minor.x" else null
+	} ?: version

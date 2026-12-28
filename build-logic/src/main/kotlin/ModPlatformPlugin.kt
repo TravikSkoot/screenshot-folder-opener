@@ -160,18 +160,11 @@ abstract class ModPlatformPlugin @Inject constructor() : Plugin<Project> {
 		}
 	}
 
-	private fun Project.configureJarTask(ctx: Context) {
+		private fun Project.configureJarTask(ctx: Context) {
 		val generateTask = tasks.named("generateModManifest")
 		tasks.withType<Jar>().configureEach {
 			archiveBaseName.set(ctx.modId)
-
-			val mcLabel = when (ctx.currentMcVersion) {
-				"26.1.2" -> "26.1.x"
-				"26.4.1" -> "26.4.x"
-				else -> ctx.currentMcVersion
-			}
-
-			archiveVersion.set(ctx.fullVersion.replace(ctx.currentMcVersion, mcLabel))
+			archiveVersion.set(ctx.labeledVersion)
 
 			dependsOn(generateTask)
 			if (ctx.loader is Loader.Forge) {

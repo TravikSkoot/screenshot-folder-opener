@@ -103,6 +103,21 @@ class Context(
 	val fullVersion: String by lazy { "$baseVersion-${loader.id}+$currentMcVersion$snapshotSuffix" }
 	val basicVersion: String by lazy { "$baseVersion$snapshotSuffix" }
 
+	private val labelOverride: String? by lazy {
+		project.sc.properties.rawOrNull("publish.versionLabel")?.to<String>()
+	}
+
+	val mcLabel: String by lazy { labelOverride ?: minecraftVersionLabel(currentMcVersion) }
+
+	val labeledVersion: String by lazy { fullVersion.replace(currentMcVersion, mcLabel) }
+
+	val loaderDisplayName: String by lazy {
+		when (loader.id) {
+			"neoforge" -> "NeoForge"
+			else -> loader.id.replaceFirstChar(Char::titlecase)
+		}
+	}
+
 	val publishAdditionalVersions: List<String> by lazy {
 		project.sc.properties.rawOrNull("publish.additionalVersions")?.to<List<String>>().orEmpty()
 	}

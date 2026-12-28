@@ -75,15 +75,12 @@ fun Project.configureModPublishing(ctx: Context) {
 		file.set(jarTask.flatMap(Jar::getArchiveFile))
 		additionalFiles.from(srcJarTask.flatMap(Jar::getArchiveFile))
 		type = releaseType
-		version = ctx.fullVersion
+		version = ctx.labeledVersion
 		changelog.set(rootProject.file("CHANGELOG.md").readText())
 		modLoaders.add(ctx.loader.id)
 
-		val loaderName = when (ctx.loader.id) {
-			"neoforge" -> "NeoForge"
-			else -> ctx.loader.id.replaceFirstChar(Char::titlecase)
-		}
-		displayName = "${ctx.modName} ${ctx.basicVersion} $loaderName ${ctx.currentMcVersion}"
+		displayName =
+			"${ctx.modName} ${ctx.basicVersion} ${ctx.loaderDisplayName} ${ctx.mcLabel}"
 
 		if (githubEnabled) {
 			github {
