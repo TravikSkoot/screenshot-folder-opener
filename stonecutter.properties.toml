@@ -38,7 +38,7 @@ dev_jvm_args_mixin_debug = [
 [[mod.pom.developers]]
 id = "travikskoot"
 name = "TravikSkoot"
-url = "https://github.com/ghost"
+url = "https://github.com/TravikSkoot"
 
 [fabric]
 deps.fabric-loader = "0.20.1"
