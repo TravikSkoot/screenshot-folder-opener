@@ -79,8 +79,11 @@ fun Project.configureModPublishing(ctx: Context) {
 		changelog.set(rootProject.file("CHANGELOG.md").readText())
 		modLoaders.add(ctx.loader.id)
 
-		displayName =
-			"${ctx.modName} ${ctx.basicVersion} ${ctx.loader.id.replaceFirstChar(Char::titlecase)} ${ctx.currentMcVersion}"
+		val loaderName = when (ctx.loader.id) {
+			"neoforge" -> "NeoForge"
+			else -> ctx.loader.id.replaceFirstChar(Char::titlecase)
+		}
+		displayName = "${ctx.modName} ${ctx.basicVersion} $loaderName ${ctx.currentMcVersion}"
 
 		if (githubEnabled) {
 			github {
